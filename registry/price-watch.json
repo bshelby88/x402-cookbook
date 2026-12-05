@@ -1,0 +1,50 @@
+{
+ "gateway_url": "https://raen-mcp-gateway.fly.dev/mcp",
+ "tools": {
+  "raen_contract_analysis": {
+   "advertised_usd": 0.005,
+   "amount_atoms": 5000,
+   "live_usd": 0.005,
+   "network_ok": true,
+   "payTo_ok": true,
+   "resource_desc_usd": 0.005,
+   "scheme": "exact"
+  },
+  "raen_dispute_letter": {
+   "advertised_usd": 0.01,
+   "amount_atoms": 10000,
+   "live_usd": 0.01,
+   "network_ok": true,
+   "payTo_ok": true,
+   "resource_desc_usd": 0.01,
+   "scheme": "exact"
+  },
+  "raen_image_generate": {
+   "advertised_usd": 0.01,
+   "amount_atoms": 10000,
+   "live_usd": 0.01,
+   "network_ok": true,
+   "payTo_ok": true,
+   "resource_desc_usd": 0.01,
+   "scheme": "exact"
+  },
+  "raen_law_lookup": {
+   "advertised_usd": 0.005,
+   "amount_atoms": 5000,
+   "live_usd": 0.005,
+   "network_ok": true,
+   "payTo_ok": true,
+   "resource_desc_usd": 0.005,
+   "scheme": "exact"
+  },
+  "raen_ticker_analysis": {
+   "advertised_usd": 0.001,
+   "amount_atoms": 1000,
+   "live_usd": 0.001,
+   "network_ok": true,
+   "payTo_ok": true,
+   "resource_desc_usd": 0.001,
+   "scheme": "exact"
+  }
+ }
+}
