@@ -28,8 +28,9 @@
       "service": "royal-ruby-x402",
       "url": "https://royal-ruby-x402.fly.dev/api/law-lookup",
       "method": "POST",
-      "price_usd": 0.05,
-      "amount_atomic": 50000,
+      "price_usd": 0.005,
+      "amount_atomic": 5000,
+      "price_corrected_2026_12_05": "Live challenge decoded 2026-12-05 = amount 5000 ($0.005); agentcash check and 402index listing agree. Prior 50000 was stale.",
       "payto_verified_live": true,
       "verified_utc": "2026-11-22T11:05:00Z"
     },
