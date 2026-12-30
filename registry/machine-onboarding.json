@@ -173,7 +173,7 @@
           "narrative": "I do not recognize this account and want the collector to provide enough information to identify it.",
           "collector_letter": "Example Collections LLC claims $1,842.17 for account ending 0123."
         },
-        "retired_2026_11_24": "RETIRED (owner decision 2026-11-24): scale-to-zero, reversible, not purchase-eligible. Human-billed $5.00 held. Do not send payments; recipe kept for the record."
+        "was_retired_2026_11_24": "Was RETIRED (owner decision 2026-11-24): scale-to-zero, reversible. Re-probed 2026-12-30: live 402, $5.00, canonical payTo - fleet restored 2026-12-29. The live 402 challenge is authoritative."
       },
       "notes": [
         "GET and POST both return a valid 402 challenge on this route (GET-challenge fix live since 2026-11-22, commit 46c883b)."

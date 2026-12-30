@@ -2,7 +2,7 @@
 permalink: /recipes/16-tradingagents.md
 ---
 
-> **RETIRED 2026-11-24 (owner decision):** this service is scaled to zero (reversible). It is no longer purchase-eligible; rows and recipes are kept for the record, annotated — not deleted. Do not send payments to it.
+> **LIVE (re-probed 2026-12-30):** the earlier retired label (2026-11-24) was stale. The service answers x402 402 challenges again (fleet restored 2026-12-29): /api/analyze-arbitrage and /api/analyze-ticker $0.05, canonical payTo. The live challenge is authoritative. Note: the arbitrage route serves a synthetic degraded demo payload; the ticker route returns an honest 503 rather than synthetic output when real analysis is unavailable.
 
 # Recipe 16 — tradingagents: multi-agent ticker consensus (demo)
 

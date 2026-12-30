@@ -2,7 +2,7 @@
 permalink: /recipes/18-staci-tradingagents.md
 ---
 
-> **RETIRED 2026-11-24 (owner decision):** this service is scaled to zero (reversible). It is no longer purchase-eligible; rows and recipes are kept for the record, annotated — not deleted. Do not send payments to it.
+> **LIVE (re-probed 2026-12-30):** the earlier retired label (2026-11-24) was stale. The service answers x402 402 challenges again (fleet restored 2026-12-29): /api/analyze-ticker $5.00, canonical payTo. The live challenge is authoritative.
 
 # Recipe 18 — staci-tradingagents: full BUY/HOLD/SELL pipeline run
 

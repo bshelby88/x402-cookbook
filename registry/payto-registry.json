@@ -70,7 +70,7 @@
       "amount_atomic": 5000000,
       "payto_verified_live": true,
       "verified_utc": "2026-11-22T11:12:00Z",
-      "retired_2026_11_24": "RETIRED (scale-to-zero, reversible) \u2014 not purchase-eligible; entry kept for payTo-verification history."
+      "was_retired_2026_11_24": "Was RETIRED (scale-to-zero, reversible); re-probed 2026-12-30: live 402, $5.00, canonical payTo - fleet restored 2026-12-29. Entry kept for payTo-verification history."
     }
   ],
   "machine_verification_recipe": [
@@ -82,5 +82,5 @@
   ],
   "operator": "Royal Agentic Enterprises (RAEN)",
   "contact": "jadedfocus@gmail.com",
-  "pricing_note_2026_11_24": "Owner-approved 2026-11-24 price ladder is rolling out (deploy in progress). The price_usd fields below remain the LIVE-verified pre-ladder challenge prices; ladder price per route: royal-ruby law-lookup $0.005, contract-eye $0.005, gateway tools/call $0.005, nanobanana $0.01 (kept), sentry-forge RETIRED (scale-to-zero, reversible \u2014 not purchase-eligible). The live 402 challenge is authoritative at call time. payTo verification is unaffected by pricing."
+  "pricing_note_2026_11_24": "Owner-approved 2026-11-24 price ladder is live (re-probed 2026-12-30). The price_usd fields below are pre-ladder snapshots; live ladder prices: royal-ruby law-lookup $0.005, contract-eye $0.005, gateway tools/call $0.001-$0.01, nanobanana $0.01 (kept), sentry-forge $5.00 (live again). The live 402 challenge is authoritative at call time. payTo verification is unaffected by pricing."
 }

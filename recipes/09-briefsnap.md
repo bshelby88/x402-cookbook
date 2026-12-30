@@ -4,7 +4,7 @@ permalink: /recipes/09-briefsnap.md
 
 # Recipe 09 — briefsnap: summarize any document
 
-> **RETIRED 2026-11-24 (owner decision):** this service is scaled to zero (reversible). It is no longer purchase-eligible; this recipe is kept for the record, annotated — not deleted. Do not send payments to it.
+> **LIVE (re-probed 2026-12-30):** the earlier retired label (2026-11-24) was stale. The service answers x402 402 challenges again (fleet restored 2026-12-29): summarize $1.00, extract-actions $1.50, eli5 $1.00, compare-docs $3.00, canonical payTo. The live challenge is authoritative.
 
 Instant AI summaries, action-item extraction, and simplified explanations of any document or text.
 
